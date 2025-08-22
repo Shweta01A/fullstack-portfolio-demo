@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f8f9fa;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .stack-box {
+      padding: 20px;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-bottom: 5px;
+      transition: transform 0.15s;
+    }
+    .stack-box:hover {
+      transform: scale(1.03);
+    }
+    .description {
+      font-size: 15px;
+      color: #333;
+      text-align: left;
+      max-width: 700px;
+      margin: 10px auto 20px auto;
+      display: none; /* hide initially */
+    }
+  </style>
+</head>
+<body>
+  <h1>Full Stack Development Overview</h1>
+  <p>Click each section to see its description</p>
+
+  <div class="container my-4">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <!-- Full Stack -->
+        <div class="stack-box bg-dark" onclick="toggleDescription('fullstack')">Full Stack</div>
+        <div class="description" id="desc-fullstack"></div>
+
+        <!-- Front-End -->
+        <div class="stack-box bg-primary" onclick="toggleDescription('frontend')">Front-End</div>
+        <div class="description" id="desc-frontend"></div>
+
+        <!-- Back-End -->
+        <div class="stack-box bg-success" onclick="toggleDescription('backend')">Back-End</div>
+        <div class="description" id="desc-backend"></div>
+
+        <!-- Database -->
+        <div class="stack-box bg-warning text-dark" onclick="toggleDescription('database')">Database</div>
+        <div class="description" id="desc-database"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
